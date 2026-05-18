@@ -2,7 +2,25 @@
 
 > A sleek, high-fidelity stock analysis and technical scanning dashboard built using React, Vite, Highcharts Stock, and Material UI.
 
+## Live Links
+
+- **Live Web Application (Vercel)**: `https://stocks-analysis-one.vercel.app/`
+- **Demo Video**: https://drive.google.com/file/d/1rNeIsZ1xJQBKSokp1eu_VzivorX4sXCv/view
+
 ## Live Demo & Visuals
+
+### 📊 Real-Time Scanning Dashboard (Light & Dark Modes)
+<p align="center">
+  <img src="./public/screenshots/dashboard_light.png" width="49%" alt="Light Mode Scanner Table" />
+  <img src="./public/screenshots/dashboard_dark.png" width="49%" alt="Dark Mode Scanner Table" />
+</p>
+
+### 📈 Premium Trading Charts & Indicators
+<p align="center">
+  <img src="./public/screenshots/chart_area_light.png" width="32%" alt="Area Price + Volume Chart" />
+  <img src="./public/screenshots/chart_candlestick_light.png" width="32%" alt="Candlestick Chart Light" />
+  <img src="./public/screenshots/chart_candlestick_dark.png" width="32%" alt="Candlestick Chart Dark" />
+</p>
 
 - **Theme Modes**: Supports custom curated Light & Dark theme presets.
 - **Premium Visualization**: Real-time multi-axis trading charts featuring seamless area line/candlestick toggles, IST time alignments, and dynamic overscroll buffers exactly like Groww/TradingView.
