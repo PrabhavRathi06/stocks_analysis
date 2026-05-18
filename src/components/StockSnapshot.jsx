@@ -4,14 +4,14 @@ import { useTheme } from '../context/ThemeContext';
 
 // Stats to display (key from API response, label to show)
 const STATS = [
-  { key: 'open',             label: 'OPEN',     getValue: (d) => d?.open || d?.rangeIntraday?.open },
-  { key: 'high',             label: 'HIGH',     getValue: (d) => d?.high || d?.rangeIntraday?.high },
-  { key: 'low',              label: 'LOW',      getValue: (d) => d?.low || d?.rangeIntraday?.low },
-  { key: 'close',            label: 'CLOSE',    getValue: (d) => d?.close || d?.rangeIntraday?.close },
-  { key: 'volume',           label: 'VOLUME',   getValue: (d) => d?.volume },
+  { key: 'open',             label: 'OPEN',     getValue: (d) => d?.ohlc?.open || d?.open },
+  { key: 'high',             label: 'HIGH',     getValue: (d) => d?.ohlc?.high || d?.high || d?.rangeIntraday?.high },
+  { key: 'low',              label: 'LOW',      getValue: (d) => d?.ohlc?.low || d?.low || d?.rangeIntraday?.low },
+  { key: 'close',            label: 'CLOSE',    getValue: (d) => d?.ohlc?.close || d?.close },
+  { key: 'volume',           label: 'VOLUME',   getValue: (d) => d?.ohlc?.volume || d?.volume },
   { key: 'volCh',            label: 'VOL CH',   getValue: (d) => d?.volumeIntradayJump },
   { key: 'vwap',             label: 'VWAP',     getValue: (d) => d?.vwap },
-  { key: 'mktCap',           label: 'MKT CAP',  getValue: (d) => d?.mktCap },
+  { key: 'mktCap',           label: 'MKT CAP',  getValue: (d) => d?.marketCap || d?.mktCap },
   { key: 'eps',              label: 'EPS',      getValue: (d) => d?.eps },
   { key: 'peRatio',          label: 'PE RATIO', getValue: (d) => d?.pe },
   { key: 'oiCh',             label: 'OI CH',    getValue: (d) => d?.totalFuturesOi },
@@ -69,7 +69,6 @@ const StockSnapshot = ({ symbol }) => {
 
   return (
     <div className="snapshot-section">
-      <div className="snapshot-label">Stock Snapshot</div>
       <div
         className="snapshot-grid"
         style={{ borderColor: borderClr, background: bg }}
